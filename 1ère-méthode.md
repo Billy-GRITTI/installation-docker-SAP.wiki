@@ -2,8 +2,8 @@ Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un 
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/6688fb8a-0b50-4f10-b79c-d36d3f09002d" /><br>
 Ensuite, j’ai vérifié les ressources de la machine avec les commandes `free -h`, `df -h` et `nproc`. Cela m’a permis de confirmer que l’ordinateur avait assez de mémoire, d’espace disque et de puissance processeur pour faire fonctionner SAP dans un conteneur Docker.
 
-Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.
-
+Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.<br>
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/fd4c9efa-ea94-4839-aa56-3a72509c7d21" /><br>
 (Les images qui ont été testées sont `sapse/abap-platform-trial` et `weidongshen/abap-platform-trial:1909_SP01`).
 
 Le lancement du conteneur a révélé plusieurs blocages liés à la configuration de SAP.
@@ -15,7 +15,7 @@ Ensuite, il y a eu une erreur de hostname. SAP ne fonctionne qu'avec le nom d'h�
 Enfin, j'ai eu un problème de licence avec la base de données HANA. Les logs indiquaient que la licence était expirée (« HDB license has expired »). Cela a empêché le lancement du Dispatcher et des processus de travail (Worker Processes).
 
 Cela m'a appris qu'installer SAP sur Docker demande une configuration précise du système Linux (kernel, réseau et licences). Ce n'est pas une simple installation automatisée, cela nécessite de savoir analyser les logs pour corriger les erreurs de démarrage une par une.
-<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/fd4c9efa-ea94-4839-aa56-3a72509c7d21" />
+
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/57c85bd0-8117-40cf-8937-5b37a3995136" />
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/1d0e88a5-8d88-4a41-8105-f5ca2ba3a68f" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/fc175f6d-d975-494f-a153-cd6729f0f05f" />
