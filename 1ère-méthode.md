@@ -15,9 +15,9 @@ Ensuite, il y a eu une erreur de hostname. SAP ne fonctionne qu'avec le nom d'h�
 Enfin, j'ai eu un problème de licence avec la base de données HANA. Les logs indiquaient que la licence était expirée (« HDB license has expired »). Cela a empêché le lancement du Dispatcher et des processus de travail (Worker Processes).
 
 Cela m'a appris qu'installer SAP sur Docker demande une configuration précise du système Linux (kernel, réseau et licences). Ce n'est pas une simple installation automatisée, cela nécessite de savoir analyser les logs pour corriger les erreurs de démarrage une par une.
-<img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/fd4c9efa-ea94-4839-aa56-3a72509c7d21" />
-<img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/57c85bd0-8117-40cf-8937-5b37a3995136" />
-<img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/1d0e88a5-8d88-4a41-8105-f5ca2ba3a68f" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/fd4c9efa-ea94-4839-aa56-3a72509c7d21" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/57c85bd0-8117-40cf-8937-5b37a3995136" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/1d0e88a5-8d88-4a41-8105-f5ca2ba3a68f" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/fc175f6d-d975-494f-a153-cd6729f0f05f" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/05ab3cab-0fe6-4f3a-9b79-94bc3cab9e06" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/1ab0ba90-01d3-4c63-bd18-af1aaabdc590" />
