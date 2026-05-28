@@ -1,3 +1,8 @@
 J'ai commencé par mettre à jour mon système Ubuntu pour garantir la compatibilité des paquets. Malgré des erreurs de signatures GPG sur les dépôts Docker, j'ai installé docker.io et validé son fonctionnement avec le conteneur hello-world ; cette étape était indispensable pour la gestion future de services conteneurisés.
 Ensuite, j'ai configuré l'environnement d'exécution Java, pilier central des outils SAP. J'ai installé OpenJDK 17 via le terminal, puis utilisé wget pour récupérer l'installateur Eclipse. Cette centralisation sur le JDK 17 est nécessaire car les versions récentes d'Eclipse et des outils ADT (ABAP Development Tools) requièrent une machine virtuelle Java à jour.
 Après l'extraction, j'ai lancé Eclipse malgré quelques alertes graphiques dans le terminal, afin d'accéder à l'interface de création de projets ABAP. Parallèlement, j'ai configuré mon compte SAP BTP sur le cockpit Cloud (région Singapour) pour obtenir les accès aux services. L'objectif était de lier mon IDE local à cette instance Cloud, mais la démarche s'est arrêtée avant la finalisation de cette connexion.
+
+<img width="1792" height="2017" alt="Image" src="https://github.com/user-attachments/assets/f9d6dd80-fa01-44ea-bd38-0ec8493419bb" />
+<img width="1767" height="2051" alt="Image" src="https://github.com/user-attachments/assets/4403f7da-a4ee-4460-bad1-8a7a84c7ed7f" />
+<img width="1798" height="2103" alt="Image" src="https://github.com/user-attachments/assets/0ba1265a-0053-4bbe-95f9-f0ae0488ce99" />
+<img width="2972" height="1683" alt="Image" src="https://github.com/user-attachments/assets/259d5f02-5a41-4b82-9e06-1cadcb413789" />
