@@ -16,10 +16,10 @@ Enfin, j'ai eu un problème de licence avec la base de données HANA. Les logs i
 
 Cela m'a appris qu'installer SAP sur Docker demande une configuration précise du système Linux (kernel, réseau et licences). Ce n'est pas une simple installation automatisée, cela nécessite de savoir analyser les logs pour corriger les erreurs de démarrage une par une.
 
-<img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/b8e83711-5412-488b-947f-c0c31e1d9353" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/b8e83711-5412-488b-947f-c0c31e1d9353" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/2aa9d758-bce3-4ec3-843d-b209d497e5ee" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/9aa30272-1323-40da-a05c-ebb16a981612" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/0dad01cd-8dbe-436f-b7e7-2881bcc33796" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4eb59705-e77e-4eb8-be78-d505c32a3beb" />
-<img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/563939c4-fc26-49af-b3f2-a9357bf4279e" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/563939c4-fc26-49af-b3f2-a9357bf4279e" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4af40c6b-6aa3-45aa-b039-e3d5f6f14e34" />
