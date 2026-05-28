@@ -2,8 +2,8 @@ Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un 
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/0dad01cd-8dbe-436f-b7e7-2881bcc33796" /><br>
 Ensuite, j’ai vérifié les ressources de la machine avec les commandes `free -h`, `df -h` et `nproc`. Cela m’a permis de confirmer que l’ordinateur avait assez de mémoire, d’espace disque et de puissance processeur pour faire fonctionner SAP dans un conteneur Docker.
 
-Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.
-
+Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.<br>
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/563939c4-fc26-49af-b3f2-a9357bf4279e" /><br>
 (Les images qui ont été testées sont `sapse/abap-platform-trial` et `weidongshen/abap-platform-trial:1909_SP01`).
 
 Le lancement du conteneur a révélé plusieurs blocages liés à la configuration de SAP.
@@ -21,5 +21,5 @@ Cela m'a appris qu'installer SAP sur Docker demande une configuration précise d
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/9aa30272-1323-40da-a05c-ebb16a981612" />
 
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4eb59705-e77e-4eb8-be78-d505c32a3beb" />
-<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/563939c4-fc26-49af-b3f2-a9357bf4279e" />
+
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4af40c6b-6aa3-45aa-b039-e3d5f6f14e34" />
