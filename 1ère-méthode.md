@@ -8,6 +8,8 @@ Pendant les tests, j’ai rencontré plusieurs problèmes. Lors d’une connexio
 
 J’ai également eu un problème de permissions avec Docker lors du téléchargement de l’image SAP. Le message “permission denied while trying to connect to the Docker daemon socket” indiquait que mon utilisateur n’avait pas encore les droits nécessaires. Pour corriger cela, il fallait redémarrer la session utilisateur ou utiliser temporairement `sudo`.
 
+(Les images qui ont été testées sont `sapse/abap-platform-trial` et `weidongshen/abap-platform-trial:1909_SP01`).
+
 Enfin, lors du téléchargement d’une autre image Docker SAP, le téléchargement s’est arrêté à cause d’un problème réseau lié au DNS (“i/o timeout”). Cette erreur venait probablement d’une connexion Internet instable ou d’un problème de configuration réseau.
 
 Ce projet m’a permis de découvrir l’installation de Docker, la gestion des permissions Linux, l’utilisation du SSH et les difficultés possibles lors du déploiement d’un environnement SAP sur Linux.
