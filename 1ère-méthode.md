@@ -8,18 +8,13 @@ Après cela, j’ai installé Docker avec les commandes `apt install docker.io`,
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4eb59705-e77e-4eb8-be78-d505c32a3beb" /><br>
 Le lancement du conteneur a révélé plusieurs blocages liés à la configuration de SAP.
 
-D'abord, le démarrage a échoué à cause des limites du noyau Linux. Le paramètre kernel.shmmni était à 4096 alors que SAP exige 32768. J'ai dû modifier le fichier /etc/sysctl.conf pour augmenter cette valeur et l'appliquer de façon permanente.
-
-Ensuite, il y a eu une erreur de hostname. SAP ne fonctionne qu'avec le nom d'hôte vhcala4hci. Pour corriger cela, j'ai ajouté l'option `-h vhcala4hci` à ma commande `Docker run` pour que le conteneur utilise le nom attendu par le logiciel.
-
+D'abord, le démarrage a échoué à cause des limites du noyau Linux. Le paramètre kernel.shmmni était à 4096 alors que SAP exige 32768. J'ai dû modifier le fichier /etc/sysctl.conf pour augmenter cette valeur et l'appliquer de façon permanente.<br>
+<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/2aa9d758-bce3-4ec3-843d-b209d497e5ee" /><br>
+Ensuite, il y a eu une erreur de hostname. SAP ne fonctionne qu'avec le nom d'hôte vhcala4hci. Pour corriger cela, j'ai ajouté l'option `-h vhcala4hci` à ma commande `Docker run` pour que le conteneur utilise le nom attendu par le logiciel.<br>
+<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4af40c6b-6aa3-45aa-b039-e3d5f6f14e34" /><br>
 Enfin, j'ai eu un problème de licence avec la base de données HANA. Les logs indiquaient que la licence était expirée (« HDB license has expired »). Cela a empêché le lancement du Dispatcher et des processus de travail (Worker Processes).
 
 Cela m'a appris qu'installer SAP sur Docker demande une configuration précise du système Linux (kernel, réseau et licences). Ce n'est pas une simple installation automatisée, cela nécessite de savoir analyser les logs pour corriger les erreurs de démarrage une par une.
 
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/b8e83711-5412-488b-947f-c0c31e1d9353" />
-<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/2aa9d758-bce3-4ec3-843d-b209d497e5ee" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/9aa30272-1323-40da-a05c-ebb16a981612" />
-
-
-
-<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4af40c6b-6aa3-45aa-b039-e3d5f6f14e34" />
