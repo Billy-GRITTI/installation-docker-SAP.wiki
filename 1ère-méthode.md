@@ -4,13 +4,14 @@ Ensuite, j’ai vérifié les ressources de la machine avec les commandes `free 
 
 Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.
 
-Pendant les tests, j’ai rencontré plusieurs problèmes. Lors d’une connexion SSH, j’ai d’abord utilisé une mauvaise syntaxe dans la commande, puis j’ai obtenu une erreur “Connection refused”, ce qui signifiait que le service SSH n’était pas accessible sur la machine distante.
-
-J’ai également eu un problème de permissions avec Docker lors du téléchargement de l’image SAP. Le message “permission denied while trying to connect to the Docker daemon socket” indiquait que mon utilisateur n’avait pas encore les droits nécessaires. Pour corriger cela, il fallait redémarrer la session utilisateur ou utiliser temporairement `sudo`.
-
 (Les images qui ont été testées sont `sapse/abap-platform-trial` et `weidongshen/abap-platform-trial:1909_SP01`).
 
-Enfin, lors du téléchargement d’une autre image Docker SAP, le téléchargement s’est arrêté à cause d’un problème réseau lié au DNS (“i/o timeout”). Cette erreur venait probablement d’une connexion Internet instable ou d’un problème de configuration réseau.
+Le lancement du conteneur a révélé plusieurs blocages liés à la configuration de SAP.
 
-Ce projet m’a permis de découvrir l’installation de Docker, la gestion des permissions Linux, l’utilisation du SSH et les difficultés possibles lors du déploiement d’un environnement SAP sur Linux.
+D'abord, le démarrage a échoué à cause des limites du noyau Linux. Le paramètre kernel.shmmni était à 4096 alors que SAP exige 32768. J'ai dû modifier le fichier /etc/sysctl.conf pour augmenter cette valeur et l'appliquer de façon permanente.
 
+Ensuite, il y a eu une erreur de hostname. SAP ne fonctionne qu'avec le nom d'hôte vhcala4hci. Pour corriger cela, j'ai ajouté l'option `-h vhcala4hci` à ma commande `Docker run` pour que le conteneur utilise le nom attendu par le logiciel.
+
+Enfin, j'ai eu un problème de licence avec la base de données HANA. Les logs indiquaient que la licence était expirée (« HDB license has expired »). Cela a empêché le lancement du Dispatcher et des processus de travail (Worker Processes).
+
+Cela m'a appris qu'installer SAP sur Docker demande une configuration précise du système Linux (kernel, réseau et licences). Ce n'est pas une simple installation automatisée, cela nécessite de savoir analyser les logs pour corriger les erreurs de démarrage une par une.
