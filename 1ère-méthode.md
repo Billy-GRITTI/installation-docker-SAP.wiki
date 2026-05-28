@@ -1,5 +1,5 @@
-Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un environnement SAP ABAP Trial avec Docker. J’ai commencé par créer un dossier `/data/sap` pour stocker les fichiers nécessaires au projet et j’ai modifié les permissions pour pouvoir y accéder facilement avec mon utilisateur.
-
+Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un environnement SAP ABAP Trial avec Docker. J’ai commencé par créer un dossier `/data/sap` pour stocker les fichiers nécessaires au projet et j’ai modifié les permissions pour pouvoir y accéder facilement avec mon utilisateur.<br>
+<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/0dad01cd-8dbe-436f-b7e7-2881bcc33796" /><br>
 Ensuite, j’ai vérifié les ressources de la machine avec les commandes `free -h`, `df -h` et `nproc`. Cela m’a permis de confirmer que l’ordinateur avait assez de mémoire, d’espace disque et de puissance processeur pour faire fonctionner SAP dans un conteneur Docker.
 
 Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.
@@ -19,7 +19,7 @@ Cela m'a appris qu'installer SAP sur Docker demande une configuration précise d
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/b8e83711-5412-488b-947f-c0c31e1d9353" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/2aa9d758-bce3-4ec3-843d-b209d497e5ee" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/9aa30272-1323-40da-a05c-ebb16a981612" />
-<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/0dad01cd-8dbe-436f-b7e7-2881bcc33796" />
+
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4eb59705-e77e-4eb8-be78-d505c32a3beb" />
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/563939c4-fc26-49af-b3f2-a9357bf4279e" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/4af40c6b-6aa3-45aa-b039-e3d5f6f14e34" />
