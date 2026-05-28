@@ -1,7 +1,7 @@
 <div align="center">
 J'ai commencé par mettre à jour mon système Ubuntu pour garantir la compatibilité des paquets. Malgré des erreurs de signatures GPG sur les dépôts Docker, j'ai installé docker.io et validé son fonctionnement avec le conteneur hello-world ; cette étape était indispensable pour la gestion future de services conteneurisés.
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/f9d6dd80-fa01-44ea-bd38-0ec8493419bb" />
-<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/4403f7da-a4ee-4460-bad1-8a7a84c7ed7f" />
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/4403f7da-a4ee-4460-bad1-8a7a84c7ed7f" /><br>
 Ensuite, j'ai configuré l'environnement d'exécution Java, pilier central des outils SAP. J'ai installé OpenJDK 17 via le terminal, puis utilisé wget pour récupérer l'installateur Eclipse. Cette centralisation sur le JDK 17 est nécessaire car les versions récentes d'Eclipse et des outils ADT (ABAP Development Tools) requièrent une machine virtuelle Java à jour.<br>
 <img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/0ba1265a-0053-4bbe-95f9-f0ae0488ce99" /><br>
 Après l'extraction, j'ai lancé Eclipse malgré quelques alertes graphiques dans le terminal, afin d'accéder à l'interface de création de projets ABAP. Parallèlement, j'ai configuré mon compte SAP BTP sur le cockpit Cloud (région Singapour) pour obtenir les accès aux services. L'objectif était de lier mon IDE local à cette instance Cloud, mais la démarche n'a pas pu aboutir à cause de l’obsolescence de certains outils et des restrictions du compte trial SAP BTP.
