@@ -1,5 +1,5 @@
-Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un environnement SAP ABAP Trial avec Docker. J’ai commencé par créer un dossier `/data/sap` pour stocker les fichiers nécessaires au projet et j’ai modifié les permissions pour pouvoir y accéder facilement avec mon utilisateur.
-
+Dans ce projet, j’ai préparé une machine Linux Ubuntu afin d’installer un environnement SAP ABAP Trial avec Docker. J’ai commencé par créer un dossier `/data/sap` pour stocker les fichiers nécessaires au projet et j’ai modifié les permissions pour pouvoir y accéder facilement avec mon utilisateur.<br>
+<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/6688fb8a-0b50-4f10-b79c-d36d3f09002d" /><br>
 Ensuite, j’ai vérifié les ressources de la machine avec les commandes `free -h`, `df -h` et `nproc`. Cela m’a permis de confirmer que l’ordinateur avait assez de mémoire, d’espace disque et de puissance processeur pour faire fonctionner SAP dans un conteneur Docker.
 
 Après cela, j’ai installé Docker avec les commandes `apt install docker.io`, puis j’ai activé et démarré le service Docker. J’ai aussi ajouté mon utilisateur au groupe Docker pour éviter d’utiliser `sudo` à chaque commande.
@@ -21,4 +21,3 @@ Cela m'a appris qu'installer SAP sur Docker demande une configuration précise d
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/fc175f6d-d975-494f-a153-cd6729f0f05f" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/05ab3cab-0fe6-4f3a-9b79-94bc3cab9e06" />
 <img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/1ab0ba90-01d3-4c63-bd18-af1aaabdc590" />
-<img width="600" height="300" alt="Image" src="https://github.com/user-attachments/assets/6688fb8a-0b50-4f10-b79c-d36d3f09002d" />
