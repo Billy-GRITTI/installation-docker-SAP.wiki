@@ -16,4 +16,15 @@ J’ai également essayé de relancer l’installation depuis le répertoire <st
 Enfin, j’ai été confronté à une erreur APT indiquant des paquets “garder en l’état”, ce qui signifiait que le gestionnaire de paquets était bloqué par des dépendances cassées. J’ai utilisé <i>sudo dpkg --configure -a</i> et <i>sudo apt --fix-broken install</i> pour réparer l’état du système avant de continuer l’installation.
 
 Cette installation m’a permis de comprendre que <strong>SAP HANA Express Edition</strong> repose sur un écosystème ancien, avec des vérifications de dépendances parfois obsolètes, et qu’il est souvent nécessaire d’adapter ou de contourner certains prérequis sur des distributions Linux modernes comme Ubuntu.
+<img width="1584" height="1118" alt="Image" src="https://github.com/user-attachments/assets/a24ba965-5dd3-465d-a7e6-559b0c6c0915" />
+<img width="1577" height="1207" alt="Image" src="https://github.com/user-attachments/assets/3d300bfd-b597-4c39-b27d-ff68f19c7d2d" />
+<img width="1674" height="1887" alt="Image" src="https://github.com/user-attachments/assets/847fa1d6-f79e-4529-a067-10412bdce6b8" />
+<img width="1641" height="1839" alt="Image" src="https://github.com/user-attachments/assets/353094c3-8ceb-47ff-bf49-d603e4de0e15" />
+<img width="1636" height="1772" alt="Image" src="https://github.com/user-attachments/assets/a3f282ae-fb3d-47ae-b70a-501829f58b70" />
+<img width="1653" height="1841" alt="Image" src="https://github.com/user-attachments/assets/d2fd1b4f-a8ae-4118-a63f-1f8cb6c1c5ee" />
+<img width="1625" height="1822" alt="Image" src="https://github.com/user-attachments/assets/a584a81e-20be-4c70-934a-4109d1cfdf0a" />
+<img width="1568" height="1702" alt="Image" src="https://github.com/user-attachments/assets/801ae69c-6289-4978-9f2b-70907f46761c" />
+<img width="1620" height="1772" alt="Image" src="https://github.com/user-attachments/assets/5cb80813-453a-449f-a2f3-938b84c073d7" />
+<img width="1562" height="1700" alt="Image" src="https://github.com/user-attachments/assets/3d2bde2d-7570-4155-8c12-61c4f6208efc" />
+<img width="1650" height="1799" alt="Image" src="https://github.com/user-attachments/assets/8733ff8b-02cf-4ec0-a286-88aaefd2f6a0" />
 </div>
